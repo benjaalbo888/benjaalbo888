@@ -13,41 +13,46 @@ I'm Benjamin, a second-year Computer Science and Engineering student in Chile. I
 
 ### Stravly
 
-A booking platform for barbershops and other appointment-based businesses. Customers choose a service, a professional and an available time. The team manages appointments and blocked hours in a shared calendar.
+<a href="./assets/screenshots/stravly.png"><img align="right" width="27%" src="./assets/screenshots/stravly.png" alt="Stravly demo with a service, barber and time selected"></a>
 
-**Built with** Next.js, React, TypeScript, Supabase and PostgreSQL.<br>
-[Try a booking](https://stravly.vercel.app/demo) · [View source](https://github.com/benjaalbo888/stravly)
+A Next.js booking app for barbershops. Customers choose a service, barber and time slot. Staff sign in with Supabase Auth, and PostgreSQL row-level security (RLS) limits each team to its own business records.
+
+[Try a booking](https://stravly.vercel.app/demo) · [Source code](https://github.com/benjaalbo888/stravly)<br clear="all">
 
 ### StravAPI
 
-A Spanish-language REST API for developers building storefront prototypes. It serves a fictional product catalog with prices in Chilean pesos and supports filtering by category, price and stock. The OpenAPI reference documents each request and response.
+<a href="./assets/screenshots/stravapi.png"><img align="right" width="27%" src="./assets/screenshots/stravapi.png" alt="StravAPI Swagger UI showing product and category routes"></a>
 
-**Built with** Node.js, Fastify, TypeScript, Drizzle ORM and PostgreSQL.<br>
-[Read the API docs](https://stravapi.vercel.app/docs) · [View source](https://github.com/benjaalbo888/stravapi)
+A Spanish-language REST API for a fictional product catalog priced in Chilean pesos. Fastify request and response schemas feed the OpenAPI reference in Swagger UI. GitHub Actions runs the automated tests against PostgreSQL.
+
+[Explore the API docs](https://stravapi.vercel.app/docs) · [Source code](https://github.com/benjaalbo888/stravapi)<br clear="all">
 
 ### StravList
 
-A mobile-first shopping list that keeps groceries on the device. Shoppers can save frequent purchases, check off items offline after the first load and move a list to another device with a JSON backup.
+<a href="./assets/screenshots/stravlist.png"><img align="right" width="27%" src="./assets/screenshots/stravlist.png" alt="StravList showing pending groceries, purchased items and favorites"></a>
 
-**Built with** React, TypeScript, Vite and Workbox.<br>
-[Open the shopping list](https://stravlist.vercel.app/) · [View source](https://github.com/benjaalbo888/stravlist)
+A mobile-first shopping PWA built with React and Vite. Workbox caches the app and the browser stores each list locally. A Playwright test closes the app, reopens it offline and checks that edits survive a reload.
+
+[Open the shopping list](https://stravlist.vercel.app/) · [Source code](https://github.com/benjaalbo888/stravlist)<br clear="all">
 
 ### Stravers Pulse
 
-I'm developing a private SaaS project for gym management and member retention.
-
-**Built with** React and Vite.
+I'm developing a private SaaS project for gym management and member retention using React and Vite.
 
 ## Tech stack
 
-- <img src="./assets/interface.svg" width="18" height="18" alt=""> **Interfaces** · HTML, CSS, JavaScript, TypeScript, React and Next.js
-- <img src="./assets/database.svg" width="18" height="18" alt=""> **Backend & data** · Node.js, Fastify, PostgreSQL and Supabase
-- <img src="./assets/branch.svg" width="18" height="18" alt=""> **Version control & deployment** · Git, GitHub Actions and Vercel
+**Languages**<br>
+<picture><img src="./assets/icons/javascript.svg" width="19" height="19" alt=""></picture>&#8288;&nbsp;JavaScript &nbsp; <picture><img src="./assets/icons/typescript.svg" width="19" height="19" alt=""></picture>&#8288;&nbsp;TypeScript &nbsp; <picture><img src="./assets/icons/html5.svg" width="19" height="19" alt=""></picture>&#8288;&nbsp;HTML &nbsp; <picture><img src="./assets/icons/css.svg" width="19" height="19" alt=""></picture>&#8288;&nbsp;CSS &nbsp; <picture><img src="./assets/icons/c.svg" width="19" height="19" alt=""></picture>&#8288;&nbsp;C&nbsp;(coursework)
+
+**Frameworks & libraries**<br>
+<picture><img src="./assets/icons/react.svg" width="19" height="19" alt=""></picture>&#8288;&nbsp;React &nbsp; <picture><img src="./assets/icons/nextdotjs.svg" width="19" height="19" alt=""></picture>&#8288;&nbsp;Next.js &nbsp; <picture><img src="./assets/icons/fastify.svg" width="19" height="19" alt=""></picture>&#8288;&nbsp;Fastify &nbsp; <picture><img src="./assets/icons/tailwindcss.svg" width="19" height="19" alt=""></picture>&#8288;&nbsp;Tailwind&nbsp;CSS
+
+**Databases & services**<br>
+<picture><img src="./assets/icons/postgresql.svg" width="19" height="19" alt=""></picture>&#8288;&nbsp;PostgreSQL &nbsp; <picture><img src="./assets/icons/supabase.svg" width="19" height="19" alt=""></picture>&#8288;&nbsp;Supabase
+
+**Runtime & tools**<br>
+<picture><img src="./assets/icons/nodedotjs.svg" width="19" height="19" alt=""></picture>&#8288;&nbsp;Node.js &nbsp; <picture><img src="./assets/icons/vite.svg" width="19" height="19" alt=""></picture>&#8288;&nbsp;Vite &nbsp; <picture><img src="./assets/icons/git.svg" width="19" height="19" alt=""></picture>&#8288;&nbsp;Git &nbsp; <picture><img src="./assets/icons/githubactions.svg" width="19" height="19" alt=""></picture>&#8288;&nbsp;GitHub&nbsp;Actions &nbsp; <picture><img src="./assets/icons/vercel.svg" width="19" height="19" alt=""></picture>&#8288;&nbsp;Vercel
 
 ## Currently learning
 
-In my coursework, I'm studying data structures, algorithms and software engineering. In my full-stack projects, I'm focusing on backend development and database design, especially how to represent schedules and keep inventory records consistent.
-
-## Connect
-
-You can [find me on GitHub](https://github.com/benjaalbo888) and follow what I'm building.
+I'm learning C at university and using it in programming assignments. My coursework also covers data structures, algorithms and software engineering. In my full-stack projects, I'm focusing on backend development and database design, especially how to represent schedules and keep inventory records consistent.
