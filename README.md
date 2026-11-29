@@ -59,4 +59,4 @@ I'm learning C at university and using it in programming assignments. My coursew
 
 ## Connect
 
-<a href="https://www.linkedin.com/in/benjamin-stravers-675269326/"><img src="./assets/icons/connect.svg" width="19" height="19" alt=""> LinkedIn</a>
+<a href="https://www.linkedin.com/in/benjaminstravers/"><img src="./assets/icons/connect.svg" width="19" height="19" alt=""> LinkedIn</a>
