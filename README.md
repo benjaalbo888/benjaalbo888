@@ -56,3 +56,7 @@ I'm developing a private SaaS project for gym management and member retention us
 ## Currently learning
 
 I'm learning C at university and using it in programming assignments. My coursework also covers data structures, algorithms and software engineering. In my full-stack projects, I'm focusing on backend development and database design, especially how to represent schedules and keep inventory records consistent.
+
+## Connect
+
+<a href="https://www.linkedin.com/in/benjamin-stravers-675269326/"><img src="./assets/icons/connect.svg" width="19" height="19" alt=""> LinkedIn</a>
